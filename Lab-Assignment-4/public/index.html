@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Connect Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat-wrapper">
+    <header class="chat-header">
+      <div>
+        <h1>Secure Connect</h1>
+        <p id="roomStatus" class="status">Not connected to a room</p>
+      </div>
+      <span id="roomBadge" class="room-badge">offline</span>
+    </header>
+
+    <div class="join-bar">
+      <input id="username" type="text" placeholder="Your name" value="Aditi">
+      <input id="room" type="text" placeholder="Room name" value="general">
+      <button id="joinBtn" type="button">Join Room</button>
+    </div>
+
+    <main id="messages" class="messages"></main>
+
+    <form id="chatForm" class="input-bar">
+      <input id="msgInput" type="text" placeholder="Write a message..." autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
